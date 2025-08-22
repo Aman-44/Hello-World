@@ -1,7 +1,7 @@
 # Hello-World 👋
 
 ## About Me
-Hi, I’m **Jaadoo**  
+Hi, I’m **Aman Gilani**  
 💻 Passionate about **Cybersecurity & Software Development**  
 🔍 Learning and exploring **SOC Analysis, Ethical Hacking, and Automation**  
 📚 Always curious to try new tools and technologies  
